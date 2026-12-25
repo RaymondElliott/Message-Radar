@@ -1,0 +1,9 @@
+import {
+  "moonbitlang/core/json",
+  "moonbitlang/core/async",
+  "moonbitlang/core/async/http",
+}
+
+options(
+  "allow-experimental-packages": true,
+)

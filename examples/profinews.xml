@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>PROFINEWS</title>
+	<atom:link href="https://profinews.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://profinews.com</link>
+	<description></description>
+	<lastBuildDate>Fri, 04 Dec 2026 21:21:35 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://profinews.com/wp-content/uploads/2016/10/cropped-app-icon-512-32x32.png</url>
+	<title>PROFINEWS</title>
+	<link>https://profinews.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>SPS 2026: From Concept to Implementation</title>
+		<link>https://profinews.com/2026/12/sps-2026-from-concept-to-implementation/</link>
+		
+		<dc:creator><![CDATA[Michael Bowne]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 20:00:39 +0000</pubDate>
+				<category><![CDATA[PI NEWS]]></category>
+		<category><![CDATA[Issue267]]></category>
+		<guid isPermaLink="false">https://profinews.com/?p=13142</guid>
+
+					<description><![CDATA[SPS 2026 is behind us, and with it, a press conference where the biggest challenge was getting so many topics across in a concise way. Let’s carry this momentum together into the new year and keep going – important milestones and concrete steps lie ahead.]]></description>
+										<content:encoded><![CDATA[<p style="font-weight: 400;">SPS 2026 is behind us – and with it a press conference where the biggest challenge was getting so many topics across in a concise way. Industrial AI, Physical AI, software-defined automation, cybersecurity and autonomous manufacturing currently dominate the agenda of the automation industry, and our technologies are key enablers and connecting elements for all of them. What matters to us: we don’t just talk about concepts – much of it is already being implemented in practice.</p>
+<p><img fetchpriority="high" decoding="async" class="aligncenter wp-image-13143 size-full" src="https://profinews.com/wp-content/uploads/2026/12/20261126_114157-Large.jpeg" alt="" width="1280" height="960" srcset="https://profinews.com/wp-content/uploads/2026/12/20261126_114157-Large.jpeg 1280w, https://profinews.com/wp-content/uploads/2026/12/20261126_114157-Large-300x225.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/20261126_114157-Large-1024x768.jpeg 1024w" sizes="(max-width: 1280px) 100vw, 1280px" /></p>
+<p style="font-weight: 400;">This is particularly evident in security. The focus was on concrete implementation steps for PROFINET Security, and we showed at SPS how security solutions for industrial automation work in practice.</p>
+<p style="font-weight: 400;">We were also able to present the next steps for IO-Link and APL/SPE in a tangible way, including in demos. Visitors could first get an overview and then dive into the details in numerous expert discussions.</p>
+<p style="font-weight: 400;">AI also plays into our hands: anyone who wants to use AI needs data – and it must be available securely and easily. This is exactly where the strength of open, standardized communication technologies lies, which we continue to develop with end-to-end communication down to the field level. At the same time, our community is becoming increasingly international.</p>
+<p style="font-weight: 400;">In many conversations, we received feedback that we are on the right track. My special thanks go to everyone who represented our topics with great expertise and dedication, and to the more than 1,000 experts worldwide who are working on the further development of our technologies.</p>
+<p style="font-weight: 400;">Let’s carry this momentum together into the new year and keep going – important milestones and concrete steps lie ahead.</p>
+<h3 style="font-weight: 400; text-align: right;"><img decoding="async" class="alignright size-medium wp-image-12249" src="https://profinews.com/wp-content/uploads/2025/12/RSC_6025-Large-300x200.jpeg" alt="" width="300" height="200" srcset="https://profinews.com/wp-content/uploads/2025/12/RSC_6025-Large-300x200.jpeg 300w, https://profinews.com/wp-content/uploads/2025/12/RSC_6025-Large-1024x682.jpeg 1024w, https://profinews.com/wp-content/uploads/2025/12/RSC_6025-Large.jpeg 1280w" sizes="(max-width: 300px) 100vw, 300px" />Xaver Schmidt<br />
+Chairman, PI</h3>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>PROFINET over SPE:  End-to-End Connectivity from Sensor to Cloud</title>
+		<link>https://profinews.com/2026/12/profinet-over-spe-end-to-end-connectivity-from-sensor-to-cloud/</link>
+		
+		<dc:creator><![CDATA[Tom Weingartner]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 19:59:35 +0000</pubDate>
+				<category><![CDATA[PI NEWS]]></category>
+		<category><![CDATA[Issue267]]></category>
+		<guid isPermaLink="false">https://profinews.com/?p=13146</guid>
+
+					<description><![CDATA[Read more about how Single Pair Ethernet (SPE) fits seamlessly into the overall landscape of PI technologies, and why it is particularly well-suited for applications where compact designs and reduced cabling are critical.]]></description>
+										<content:encoded><![CDATA[<p><img decoding="async" class="aligncenter size-full wp-image-13206" src="https://profinews.com/wp-content/uploads/2026/12/Graphic_APL_SPE_en-copy.jpg" alt="" width="960" height="540" srcset="https://profinews.com/wp-content/uploads/2026/12/Graphic_APL_SPE_en-copy.jpg 960w, https://profinews.com/wp-content/uploads/2026/12/Graphic_APL_SPE_en-copy-300x169.jpg 300w, https://profinews.com/wp-content/uploads/2026/12/Graphic_APL_SPE_en-copy-800x450.jpg 800w, https://profinews.com/wp-content/uploads/2026/12/Graphic_APL_SPE_en-copy-614x345.jpg 614w, https://profinews.com/wp-content/uploads/2026/12/Graphic_APL_SPE_en-copy-640x360.jpg 640w, https://profinews.com/wp-content/uploads/2026/12/Graphic_APL_SPE_en-copy-748x420.jpg 748w, https://profinews.com/wp-content/uploads/2026/12/Graphic_APL_SPE_en-copy-320x180.jpg 320w, https://profinews.com/wp-content/uploads/2026/12/Graphic_APL_SPE_en-copy-960x540.jpg 1056w" sizes="(max-width: 960px) 100vw, 960px" /></p>
+<p>The process industry has led the way: With PROFINET over APL, end-to-end, standardized Ethernet communication is now available from the field level all the way up to higher-level automation and IT systems for potentially explosive applications. Now, Single Pair Ethernet (SPE) follows the same concept, without the explosion protection. Field devices thus become fully integrated components of an Ethernet-based automation architecture.</p>
+<p>SPE fits seamlessly into the overall landscape of PI technologies and is particularly well-suited for applications where compact designs and reduced cabling are critical. Key advantages include data and power transmission over a single cable, compact and standardized connectors compliant with IEC 63171-7, and transmission ranges of up to 1,000 meters. With SPE, users can more easily leverage additional device data for monitoring, data-driven optimization, engineering, and asset management. At the same time, the requirements of industrial automation for real-time capability, functional safety, and cybersecurity remain assured.</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-medium wp-image-13208" src="https://profinews.com/wp-content/uploads/2026/12/SPE_Logo_Color_RGB-Large-300x74.jpeg" alt="" width="300" height="74" srcset="https://profinews.com/wp-content/uploads/2026/12/SPE_Logo_Color_RGB-Large-300x74.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/SPE_Logo_Color_RGB-Large-1024x253.jpeg 1024w, https://profinews.com/wp-content/uploads/2026/12/SPE_Logo_Color_RGB-Large.jpeg 1280w" sizes="auto, (max-width: 300px) 100vw, 300px" /></p>
+<h3>Clear Specifications are the Foundation for Widespread Adoption</h3>
+<p>However, the availability of a transmission technology alone does not determine its industrial success. What is crucial are precise specifications, engineering rules, test tools, qualified testing laboratories, and independent certification. Only this combination enables manufacturers to develop interoperable products and provides users with the necessary investment security. This is the only way to reliably and easily deploy devices from different manufacturers within shared automation architectures.</p>
+<p>PI is therefore following the same approach with SPE that has already proven successful with PROFINET over APL and is now focusing on standardization, engineering guidelines, and conformance testing. The APL/SPE Port Specification Revision 3.1 was published in September 2026.  At the same time, the SPE Engineering Guideline is under review by the Standards Development Organization (SDO), and the APL/SPE conformance test by the joint working group is scheduled for the first quarter of 2027. The first SPE certification is planned for April 2027.</p>
+<h3>From Technology to Ecosystem</h3>
+<p>SPS 2026 thus marks an important turning point. A certifiable PROFINET ecosystem is already available for Ethernet-APL. SPE is following suit with engineering guidelines, conformance tests, and the planned certification in 2027. In doing so, PI is not losing sight of important topics such as security and safety; both are being systematically integrated into the architecture.</p>
+<p>Whether SPE or Ethernet-APL &#8211; regardless of the industry &#8211; users will receive a consistent, standardized, and certifiable ecosystem that seamlessly integrates field devices into the world of digital automation. PROFINET is thus ready for the next generation of the field level: end-to-end, secure, and simple.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>PROFINET Security: From Strategy to Implementation</title>
+		<link>https://profinews.com/2026/12/profinet-security-from-strategy-to-implementation/</link>
+		
+		<dc:creator><![CDATA[Tom Weingartner]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 19:58:53 +0000</pubDate>
+				<category><![CDATA[PI NEWS]]></category>
+		<category><![CDATA[Issue267]]></category>
+		<guid isPermaLink="false">https://profinews.com/?p=13162</guid>
+
+					<description><![CDATA[At SPS 2026, PI presented concrete measures that manufacturers and users can employ to implement security in a targeted and risk-based manner. Take a look at the various measures presented.]]></description>
+										<content:encoded><![CDATA[<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-12343" src="https://profinews.com/wp-content/uploads/2026/02/PI_Scalable_Security.jpg" alt="" width="960" height="540" srcset="https://profinews.com/wp-content/uploads/2026/02/PI_Scalable_Security.jpg 960w, https://profinews.com/wp-content/uploads/2026/02/PI_Scalable_Security-300x169.jpg 300w, https://profinews.com/wp-content/uploads/2026/02/PI_Scalable_Security-800x450.jpg 800w, https://profinews.com/wp-content/uploads/2026/02/PI_Scalable_Security-748x420.jpg 748w, https://profinews.com/wp-content/uploads/2026/02/PI_Scalable_Security-320x180.jpg 320w, https://profinews.com/wp-content/uploads/2026/02/PI_Scalable_Security-640x360.jpg 640w, https://profinews.com/wp-content/uploads/2026/02/PI_Scalable_Security-960x540.jpg 1056w, https://profinews.com/wp-content/uploads/2026/02/PI_Scalable_Security-528x297.jpg 528w, https://profinews.com/wp-content/uploads/2026/02/PI_Scalable_Security-614x345.jpg 614w" sizes="auto, (max-width: 960px) 100vw, 960px" /></p>
+<p>Security is the top priority in the automation industry. PI is leading the way in driving the implementation of PROFINET security. “We don’t want to look away or overreact; rather, we want to assess risks and take targeted action,” says Xaver Schmidt, PI Chairman. “With Application Classes, guidelines, and certification, we provide the concrete tools to do so.”</p>
+<p>At SPS 2026, the PI organization presented concrete measures that manufacturers and users can use to implement security in a targeted and risk-based manner.</p>
+<h3>Technology: Application Classes Are Available</h3>
+<p>PI has further developed the previous Security Classes into Application Classes. Depending on the risk assessment, they can be implemented individually or in combination. Secure Cell, featuring network segmentation and defense-in-depth, is already available with PROFINET today. It is IEC 62443-compliant and backward-compatible, thus protecting existing investments. Secure Access with the Service eXchange Protocol (SXP) for secure device access, as well as Secure Realtime for protection against tampering and eavesdropping within the cell, are available with PROFINET V2.5.</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-medium wp-image-10217" src="https://profinews.com/wp-content/uploads/2022/12/PROFINET-_rgb_2020-300x119.jpg" alt="" width="300" height="119" srcset="https://profinews.com/wp-content/uploads/2022/12/PROFINET-_rgb_2020-300x119.jpg 300w, https://profinews.com/wp-content/uploads/2022/12/PROFINET-_rgb_2020-690x273.jpg 748w, https://profinews.com/wp-content/uploads/2022/12/PROFINET-_rgb_2020-640x253.jpg 640w, https://profinews.com/wp-content/uploads/2022/12/PROFINET-_rgb_2020.jpg 690w" sizes="auto, (max-width: 300px) 100vw, 300px" /></p>
+<h3>Operation: Security in Practice</h3>
+<p>For security to function effectively in day-to-day operations, commissioning, device replacement, and certificate management must be clearly defined. PROFINET Security provides a clear interface for this purpose to cover various scenarios. This enables users to centrally manage a wide range of machines and systems via a unified security management system &#8211; from the smallest machine to an entire plant.</p>
+<h3>Support for CRA Readiness</h3>
+<p>A new white paper, “Contribution of PROFINET to EU CRA Compliance,” shows how PI supports manufacturers in implementing the requirements of the EU Cyber Resilience Act.</p>
+<h3>Trust Through Certification</h3>
+<p>In addition to specifications and guidelines, PI provides manufacturers with additional assurance through certification. The first level of certification is already available. Manufacturers can use it to demonstrate the security features of their devices, and users gain a reliable basis for their selection. In addition, manufacturers can test the development progress of their devices at a plugfest.</p>
+<h3>Three Steps to Get Started</h3>
+<p>For a systematic approach, PI recommends determining security needs, planning security holistically, and implementing the plans collaboratively. PI guidelines, training, and certifications provide support in this process.</p>
+<p>For more information on PI Security, visit: <a href="https://www.profibus.com/security" target="_blank" rel="noopener">www.profibus.com/security</a>.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>New PROFINET Products – December 2026</title>
+		<link>https://profinews.com/2026/12/new-profinet-products-december-2026/</link>
+		
+		<dc:creator><![CDATA[Michael Bowne]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 19:57:33 +0000</pubDate>
+				<category><![CDATA[PRODUCT NEWS]]></category>
+		<category><![CDATA[Issue267]]></category>
+		<guid isPermaLink="false">https://profinews.com/?p=13156</guid>
+
+					<description><![CDATA[Five new PROFINET (and one MTP) products to announce this month: communication chips from Hilscher, modules from Texas Instruments, weight indicators from LAUMAS, washdown IP69K I/O from TURCK, compact drives from NORD, and an MTP file generator from TURCK.]]></description>
+										<content:encoded><![CDATA[<p style="text-align: center;"><em>Click on a headline or image below to learn more about a given new product.</em></p>
+<hr />
+<h3><a href="https://www.hilscher.com/na/company/news/the-power-of-limitless-hilscher-unveils-netx-902-and-netx-912-at-sps-2026" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13176" src="https://profinews.com/wp-content/uploads/2026/12/netX900-image-300x200.jpg" alt="" width="300" height="200" srcset="https://profinews.com/wp-content/uploads/2026/12/netX900-image-300x200.jpg 300w, https://profinews.com/wp-content/uploads/2026/12/netX900-image-1024x682.jpg 1024w, https://profinews.com/wp-content/uploads/2026/12/netX900-image.jpg 1280w" sizes="auto, (max-width: 300px) 100vw, 300px" />New Secure Industrial Communication Chips</a></h3>
+<p><strong>Hilscher</strong> has announced the introduction of its <span class="s4">netX</span><span class="s4"> 902 and </span><span class="s4">netX</span><span class="s4"> 912, two Gigabit-capable network controllers. The netX 900 platform supports PROFINET at 100 Mbps or Gigabit speeds, TSN, and IIoT protocols all on a single hardware platform. The netX 900 family includes two pin- and package-compatible variants built on a common communication architecture. Designed as a companion chip, netX 902 handles industrial communication while an external processor runs the application. In addition to its communication processing resources, netX 912 includes an application system and a dedicated motion system.</span></p>
+<hr />
+<h3><a href="https://www.ti.com/product/TICS100MOD" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright wp-image-13184 size-medium" src="https://profinews.com/wp-content/uploads/2026/12/SCR-20261204-krau-300x182.jpeg" alt="" width="300" height="182" srcset="https://profinews.com/wp-content/uploads/2026/12/SCR-20261204-krau-300x182.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/SCR-20261204-krau.jpeg 800w" sizes="auto, (max-width: 300px) 100vw, 300px" />Compact Module for PROFINET Integration</a></h3>
+<p>Built on TI&#8217;s AM2612 microcontroller (MCU) and DP83826AI Ethernet physical layer, the TICS100MOD from <strong>Texas Instruments</strong> is the industry&#8217;s smallest fully featured, certified communications SoM that supports PROFINET on a single piece of hardware. The TICS100MOD SoM integrates two Arm Cortex-R5F cores and external memory, providing enough compute performance to support fully featured protocol stacks and advanced factory automation applications in an optimized system footprint.</p>
+<hr />
+<h3><a href="https://www.laumas.com/en/product/w100-nx-profinet-io-weight-indicator-for-weighing-and-batching/" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13173" src="https://profinews.com/wp-content/uploads/2026/12/W100NX-Medium-300x180.jpeg" alt="" width="300" height="180" srcset="https://profinews.com/wp-content/uploads/2026/12/W100NX-Medium-300x180.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/W100NX-Medium.jpeg 640w" sizes="auto, (max-width: 300px) 100vw, 300px" />Weight Indicator with PROFINET Connectivity</a></h3>
+<p>The new W100-NX PROFINET weight indicator from <strong>LAUMAS</strong> is the evolution of the classic W100 weight indicator. Configure the parameters and control the instrument directly from a PLC using PROFINET. The new NX is faster: at 1,200 readings per second, it is 4 times faster weight reading than the old W100 model. 14 levels of digital filter can be configured and includes a wider load cell rated output range, up to 120 mV/V. It comes with the LOAD program on board, up to 99 settable formulas, slowdown functions, tapping functions, consumption logging, and batching.</p>
+<hr />
+<h3><a href="https://www.turck.com/de/en/spotlight/product-news/block-i-o-in-hygienic-design-for-food-beverage" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13171" src="https://profinews.com/wp-content/uploads/2026/12/TURCK2126-2-300x300.jpeg" alt="" width="300" height="300" srcset="https://profinews.com/wp-content/uploads/2026/12/TURCK2126-2-300x300.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/TURCK2126-2-1024x1024.jpeg 1024w, https://profinews.com/wp-content/uploads/2026/12/TURCK2126-2-150x150.jpeg 150w, https://profinews.com/wp-content/uploads/2026/12/TURCK2126-2-600x600.jpeg 600w, https://profinews.com/wp-content/uploads/2026/12/TURCK2126-2.jpeg 1380w" sizes="auto, (max-width: 300px) 100vw, 300px" />Block I/O in Hygienic Design for Food &amp; Beverage</a></h3>
+<p><strong>TURCK</strong> is expanding its block I/O portfolio with the TB Clean Line for the food, beverage, and pharmaceutical industries. The modules meet IP67 and IP69K protection ratings and are designed for washdown cleaning; their chemical resistance to cleaning agents has been tested. Stainless steel connectors, FDA-compliant materials, and Ecolab certification ensure compliance by design: machine builders save time and effort on machine-specific approvals. The TB Clean Line includes digital I/O modules, IO-Link masters, IO-Link hubs, and networking technology including PROFINET connectivity.</p>
+<hr />
+<h3><a href="https://www.nord.com/us/company/current-events/news-archives/articles/nordac-fusion-brings-motor-and-vfd.jsp" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13179" src="https://profinews.com/wp-content/uploads/2026/12/nordac_fusion-300x180.jpg" alt="" width="300" height="180" srcset="https://profinews.com/wp-content/uploads/2026/12/nordac_fusion-300x180.jpg 300w, https://profinews.com/wp-content/uploads/2026/12/nordac_fusion.jpg 770w" sizes="auto, (max-width: 300px) 100vw, 300px" />Motor and VFD Together with PROFINET</a></h3>
+<p><strong>NORD DRIVESYSTEMS</strong> recently announced NORDAC FUSION, a compact drive solution the combines a motor with decentralized NORDAC ON/ON+ variable frequency drives. NORDAC FUSION is available with either an IE3 asynchronous motor (NORDAC ON) or an IE5+ permanent magnet synchronous motor (NORDAC ON+), in ventilated and non-ventilated versions. The combined drive solution covers a power range up to 5.0 hp and can be paired with gear units from NORD’s modular product range when needed to match application needs.  Connectivity supporting PROFINET is included and also enables safe communication with the controller via PROFIsafe.</p>
+<hr />
+<h3><a href="https://www.turck.com/de/en/spotlight/product-news/mtp-toolbox-generates-codesys-and-mtp-files" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13160" src="https://profinews.com/wp-content/uploads/2026/12/TURCK1926-copy-300x300.jpg" alt="" width="300" height="300" srcset="https://profinews.com/wp-content/uploads/2026/12/TURCK1926-copy-300x300.jpg 300w, https://profinews.com/wp-content/uploads/2026/12/TURCK1926-copy-1024x1024.jpg 1024w, https://profinews.com/wp-content/uploads/2026/12/TURCK1926-copy-150x150.jpg 150w, https://profinews.com/wp-content/uploads/2026/12/TURCK1926-copy-1536x1536.jpg 1536w, https://profinews.com/wp-content/uploads/2026/12/TURCK1926-copy-600x600.jpg 600w, https://profinews.com/wp-content/uploads/2026/12/TURCK1926-copy.jpg 1654w" sizes="auto, (max-width: 300px) 100vw, 300px" />MTP Toolbox Generates MTP Files</a></h3>
+<p>As a new tool in the <strong>TURCK</strong> Automation Suite (TAS), the TAS MTP Toolbox supports the engineering of process modules according to the Module Type Package (MTP) standard. In the MTP Process Definer, process engineers without programming knowledge define processes, variables, units, and limit values. From this, the toolbox automatically generates the application structure for the controller. Typical applications include pharmaceutical and chemical plants, pilot and laboratory facilities, and skid-based automation. Once created, programs and MTP files can be reused with minimal adjustments.</p>
+<hr />
+<p>&nbsp;</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>New IO-Link Products – December 2026</title>
+		<link>https://profinews.com/2026/12/new-io-link-products-december-2026/</link>
+		
+		<dc:creator><![CDATA[Michael Bowne]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 19:56:50 +0000</pubDate>
+				<category><![CDATA[PRODUCT NEWS]]></category>
+		<category><![CDATA[Issue267]]></category>
+		<guid isPermaLink="false">https://profinews.com/?p=13175</guid>
+
+					<description><![CDATA[Eight new IO-Link products to announce this month: IP20 I/O and RFID, both from TURCK, vacuum pumps from Piab, pressure switches from IMI Norgren, master chips from Texas Instruments, signaling devices from Pfannenberg, signal conditioners from INELTA, ammonia detectors from WEG, and rotary encoders from Novotechnik.]]></description>
+										<content:encoded><![CDATA[<p style="text-align: center;"><em>Click on a headline or image below to learn more about a given new product.</em></p>
+<hr />
+<h3><a href="https://www.turck.com/de/en/spotlight/product-news/eight-io-link-ports-for-any-control-system" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13157" src="https://profinews.com/wp-content/uploads/2026/12/TURCK1826-copy2-300x300.jpeg" alt="" width="300" height="300" srcset="https://profinews.com/wp-content/uploads/2026/12/TURCK1826-copy2-300x300.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/TURCK1826-copy2-1024x1024.jpeg 1024w, https://profinews.com/wp-content/uploads/2026/12/TURCK1826-copy2-150x150.jpeg 150w, https://profinews.com/wp-content/uploads/2026/12/TURCK1826-copy2-600x600.jpeg 600w, https://profinews.com/wp-content/uploads/2026/12/TURCK1826-copy2.jpeg 1320w" sizes="auto, (max-width: 300px) 100vw, 300px" />Eight IO-Link Ports for in-Cabinet Control</a></h3>
+<p><strong>TURCK</strong> is expanding its IP20 block I/O family, the FEN20, with the FEN20-8IOL IO-Link master featuring eight IO-Link ports. The eight channels provide data from connected IO-Link devices, thereby ensuring transparency all the way down to the sensor level. In addition to IO-Link operation, the channels can be used for digital signals via the C/Q pin or a digital I/O pin. The device supports PROFINET on the industrial Ethernet networking side. The proven IP20 housing of the FEN20 family is designed for installation in the control cabinet, featuring a familiar form factor barely larger than two stacks of playing cards.</p>
+<hr />
+<h3><a href="https://www.turck.com/de/en/spotlight/product-news/flat-rfid-read-write-head-for-tight-spaces" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13161" src="https://profinews.com/wp-content/uploads/2026/12/TURCK2026-copy-300x300.jpg" alt="" width="300" height="300" srcset="https://profinews.com/wp-content/uploads/2026/12/TURCK2026-copy-300x300.jpg 300w, https://profinews.com/wp-content/uploads/2026/12/TURCK2026-copy-1024x1024.jpg 1024w, https://profinews.com/wp-content/uploads/2026/12/TURCK2026-copy-150x150.jpg 150w, https://profinews.com/wp-content/uploads/2026/12/TURCK2026-copy-600x600.jpg 600w, https://profinews.com/wp-content/uploads/2026/12/TURCK2026-copy.jpg 1383w" sizes="auto, (max-width: 300px) 100vw, 300px" />Flat RFID Read/Write Head for Tight Spaces</a></h3>
+<p><strong>TURCK</strong> introduces the TN-Q30-IOL2-0.15-RS4.41T, a compact RF read/write head with an IO-Link interface for applications with limited installation space. The housing measures just 32 × 20 × 8 mm. This allows the read/write head to fit even where readers in M12 or M18 housings are too long. Users can use it to identify small objects on small workpiece carriers as well as tools with in-metal tags directly inside the machine. Functionally, the new head corresponds to the existing RF read/write heads with IO-Link; all devices use a common IODD.</p>
+<hr />
+<h3><a href="https://www.piab.com/en-us/news/piab-introduces-picep40--compact-electrical-pump-for-compressed-air-free-vacuum-automation" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13180" src="https://profinews.com/wp-content/uploads/2026/12/picep40_draft_model_2-Medium-300x255.jpeg" alt="" width="300" height="255" srcset="https://profinews.com/wp-content/uploads/2026/12/picep40_draft_model_2-Medium-300x255.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/picep40_draft_model_2-Medium.jpeg 640w" sizes="auto, (max-width: 300px) 100vw, 300px" />Compact Pump for Vacuum Automation</a></h3>
+<p><strong>Piab</strong> is expanding its range of electrical vacuum solutions with the launch of piCEP 40 – Compact Electrical Pump, a compact and fully electric vacuum pump designed for automated and mobile handling applications where compressed air is not available, practical or preferred. With local vacuum generation close to the suction point, piCEP<img src="https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png" alt="™" class="wp-smiley" style="height: 1em; max-height: 1em;" />40 enables fast vacuum build-up, reliable gripping and simplified system design. To support efficient integration, piCEP 40 offers IO-Link communication for advanced configuration, monitoring, and diagnostics.</p>
+<hr />
+<h3><a href="https://www.norgren.com/en/products/switches-sensors" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright wp-image-13181 size-medium" src="https://profinews.com/wp-content/uploads/2026/12/PH_PS_55D_DIN_mount_2-Medium-e1796409214178-300x222.jpeg" alt="" width="300" height="222" srcset="https://profinews.com/wp-content/uploads/2026/12/PH_PS_55D_DIN_mount_2-Medium-e1796409214178-300x222.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/PH_PS_55D_DIN_mount_2-Medium-e1796409214178.jpeg 640w" sizes="auto, (max-width: 300px) 100vw, 300px" />Pressure Sensor/Switch with IO-Link</a></h3>
+<p><strong>IMI Norgren</strong> has launched its 55D pressure sensor with IO-Link. Developed as an upgrade to the IMI Norgren 54D and 51D pressure sensor ranges, the new model combines the reliability of earlier models with new usability and communication features to reduce setup errors, reduce downtime, and support faster maintenance. Key features include: an intuitive installation wizard that supports commissioning and reduces setup errors; and full IO-Link connectivity for integration with modern automation architectures.</p>
+<hr />
+<h3><a href="https://www.ti.com/product/TIOM2212" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13185" src="https://profinews.com/wp-content/uploads/2026/12/SCR-20261204-ktrm-Medium-300x195.jpeg" alt="" width="300" height="195" srcset="https://profinews.com/wp-content/uploads/2026/12/SCR-20261204-ktrm-Medium-300x195.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/SCR-20261204-ktrm-Medium.jpeg 640w" sizes="auto, (max-width: 300px) 100vw, 300px" />New IO-Link Master Chip</a></h3>
+<p>The TIOM2212 from dual-channel IO-Link master chip from <strong>Texas Instruments</strong> bridges TI&#8217;s upstream Ethernet approach to the sensor and actuator level with IO-Link connectivity, enabling engineers to connect IO-Link devices to higher-level Industrial Ethernet networks through a single platform. With advanced analog integration and built-in protection features, the TIOM2212 ensures fast, reliable data exchange between field devices. Compatible with TI&#8217;s Sitara industrial networking system-on-chip (SoC) family and AM13Ex real-time MCUs through an integrated frame handler, the TIOM2212 reduces the design complexity and costs of bridging field devices and factory control systems via an IO-Link Master.</p>
+<hr />
+<h3><a href="https://www.pfannenberg.com/en/Signaling-Solutions/"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13189" src="https://profinews.com/wp-content/uploads/2026/12/pal-l-1-r-io-link_2-Medium-300x201.jpeg" alt="" width="300" height="201" srcset="https://profinews.com/wp-content/uploads/2026/12/pal-l-1-r-io-link_2-Medium-300x201.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/pal-l-1-r-io-link_2-Medium.jpeg 640w" sizes="auto, (max-width: 300px) 100vw, 300px" />Visual and Audible Signaling with IO-Link</a></h3>
+<p><span data-contrast="none"><strong>Pfannenberg</strong> has </span><span data-contrast="auto">announced the expansion of its </span><span data-contrast="none">Indication Portfolio</span><span data-contrast="auto"> with new IO-Link-enabled signaling devices engineered to provide reliable machine status communication in increasingly connected manufacturing environments. </span><span data-contrast="auto">The launch includes the PA L 1-R IO-Link, Intense Dome 50 IO-Link, Intense Bar S IO-Link, Intense Bar M IO-Link and Intense BR 50 IO-Link. Together, these products provide a connected family of visual and combination signaling solutions for a range of industrial applications.</span><span data-ccp-props="{&quot;201341983&quot;:0,&quot;335559740&quot;:240}"> </span><span data-contrast="auto">With IO-Link capabilities integrated into key signaling products, customers can gain real-time visibility into device status, access diagnostics and health-monitoring information, and remotely configure devices to reduce manual setup and maintenance time.</span></p>
+<hr />
+<h3><a href="https://www.inelta.de/en/news/news-detail/io-link-messverstaerker-digitale-signalverarbeitung-von-dms-sensoren" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13191" src="https://profinews.com/wp-content/uploads/2026/12/io-messverstaerker_2000-Medium-300x193.jpeg" alt="" width="300" height="193" srcset="https://profinews.com/wp-content/uploads/2026/12/io-messverstaerker_2000-Medium-300x193.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/io-messverstaerker_2000-Medium.jpeg 640w" sizes="auto, (max-width: 300px) 100vw, 300px" />IO-Link Signal Conditioner: Digital Signal Processing for Strain Gauge Sensors</a></h3>
+<p class="text-justify">With its IO-Link signal conditioner, <strong>INELTA Sensorsysteme</strong> is expanding its portfolio to include a digital solution for the precise acquisition of force, pressure, and weight signals. Designed for strain gauge sensors, this signal conditioner is suitable for a wide range of applications. Wherever forces or pressure need to be reliably measured under demanding conditions, it ensures stable signal processing. The signal conditioner reliably processes signals from strain gauges and provides the measured values entirely digitally via IO-Link. Users benefit from interference-free and lossless transmission via standard sensor cables. Typical problems associated with analog interfaces—such as noise, signal loss, or voltage drops—are eliminated. Key parameters such as gain, filter settings, scaling, and threshold values can be configured directly from the controller via the IO-Link interface.</p>
+<hr />
+<h3><a href="https://www.weg.net/catalog/weg/DE/en/Safety%2C-Industrial-Sensors-and-Power-Supply-/Industrial-Sensors/Environmental-Monitoring-Sensor-EMSW/Environmental-Monitoring-Sensors-EMSW/p/MKT_WDC_GLOBAL_PRODUCT_SENSOR_EMSW" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13193" src="https://profinews.com/wp-content/uploads/2026/12/1200Wx1200H_null-300x300.jpg" alt="" width="300" height="300" srcset="https://profinews.com/wp-content/uploads/2026/12/1200Wx1200H_null-300x300.jpg 300w, https://profinews.com/wp-content/uploads/2026/12/1200Wx1200H_null-150x150.jpg 150w, https://profinews.com/wp-content/uploads/2026/12/1200Wx1200H_null-600x600.jpg 600w, https://profinews.com/wp-content/uploads/2026/12/1200Wx1200H_null.jpg 641w" sizes="auto, (max-width: 300px) 100vw, 300px" />Environmental Monitoring Sensors for Ammonia Detection</a></h3>
+<p><strong>WEG</strong> has launched its new EMSW environmental monitoring sensor line. Ammonia is commonly encountered in applications ranging from industrial refrigeration to chemical and pharmaceutical processing. The WEG EMSW sensors can continuously monitor ammonia (NH₃), temperature and humidity, combining local audible and visual alarms with connectivity to wider industrial control and monitoring systems. Designed for temporary and permanent installations, EMSW sensors have an IP66 protection rating, an operating temperature range of 0 to 50°C, and are CE certified. The EMSW-ANG variant operates from a 13 to 32Vdc supply and provides IO-Link and NFC connectivity.</p>
+<hr />
+<h3><a href="https://www.novotechnik.com/mb1/" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-13194" src="https://profinews.com/wp-content/uploads/2026/12/SCR-20261204-lnoq-300x300.jpeg" alt="" width="300" height="300" srcset="https://profinews.com/wp-content/uploads/2026/12/SCR-20261204-lnoq-300x300.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/SCR-20261204-lnoq-150x150.jpeg 150w, https://profinews.com/wp-content/uploads/2026/12/SCR-20261204-lnoq.jpeg 545w" sizes="auto, (max-width: 300px) 100vw, 300px" />Magnetic Encoder/Rotary Sensor with IO-Link</a></h3>
+<p><strong>Novotechnik</strong> has announced the MB1-3600 Series of non-contact multi-turn magnetic rotary sensors for industrial and mobile machinery, including a heavy-duty model. The sensors measure up to 44 turns, or 15,840 degrees, and continue counting turns while unpowered. They maintain position accuracy, retain the position value for years, and report it when power is restored. The IO-Link version measures position, speed, temperature, and supply voltage. Depending on configuration, position resolution is 16 bits per revolution or 0.01°/LSB. It provides a 1 kHz update rate, linearity of ±1° or better, and repeatability of ±0.1° or better.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>PI Launches New ECLASS-Based Product Catalog</title>
+		<link>https://profinews.com/2026/12/pi-launches-new-eclass-based-product-catalog/</link>
+		
+		<dc:creator><![CDATA[Tom Weingartner]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 19:55:53 +0000</pubDate>
+				<category><![CDATA[PI NEWS]]></category>
+		<category><![CDATA[Issue267]]></category>
+		<guid isPermaLink="false">https://profinews.com/?p=13165</guid>
+
+					<description><![CDATA[With its new PI ECLASS-based product catalog, PI combines the scope of its existing offering with a modern user experience, more comprehensive product information, and an internationally standardized database.]]></description>
+										<content:encoded><![CDATA[<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-13166" src="https://profinews.com/wp-content/uploads/2026/12/ProductFinder_EN.png" alt="" width="960" height="960" srcset="https://profinews.com/wp-content/uploads/2026/12/ProductFinder_EN.png 960w, https://profinews.com/wp-content/uploads/2026/12/ProductFinder_EN-300x300.png 300w, https://profinews.com/wp-content/uploads/2026/12/ProductFinder_EN-150x150.png 150w, https://profinews.com/wp-content/uploads/2026/12/ProductFinder_EN-600x600.png 600w, https://profinews.com/wp-content/uploads/2026/12/ProductFinder_EN-614x614.png 614w, https://profinews.com/wp-content/uploads/2026/12/ProductFinder_EN-640x640.png 640w, https://profinews.com/wp-content/uploads/2026/12/ProductFinder_EN-748x748.png 748w, https://profinews.com/wp-content/uploads/2026/12/ProductFinder_EN-320x320.png 320w, https://profinews.com/wp-content/uploads/2026/12/ProductFinder_EN-960x960.png 1056w" sizes="auto, (max-width: 960px) 100vw, 960px" /></p>
+<p>PI is launching its new PI ECLASS product catalog, thereby consistently further developing an information platform that is already in heavy use. With more than 190,000 visits per year, the previous PI product catalog has established itself as an important resource for searching for products featuring PI technologies. International usage is growing particularly rapidly: visits via the international website are increasing by about 50 percent annually, with the trend continuing upward.</p>
+<p>While the current product catalog is primarily filled by PNO member companies, PI is consistently positioning the new platform with an international focus. The goal is to make significantly more product information from manufacturers within the global PI community available and to offer users centralized access to products featuring PI technologies.</p>
+<h3>Unified Database with ECLASS</h3>
+<p>The new product catalog is based on the internationally established ECLASS classification standard. Product information is thus structured uniformly and described using defined technical characteristics. A modern design and a structured product search enhance the user experience and enable targeted searches for manufacturers, product types, features, and PI technologies.</p>
+<p>In addition to technical characteristics, the product pages may contain further information, documents, downloads, and links. Initially, the technology filter will include PROFINET as well as PROFIdrive, PROFIsafe, PROFIenergy, Encoder Profile, PA Profile, Remote I/O for FA, Remote I/O for PA, SRCI and LVSG. The new PROFINET over APL devices will be added directly to this new product catalog, so that the new product finder will evolve into the central information platform for PROFINET over APL.</p>
+<p>At the same time, the structured database opens up new possibilities for the digital use of product information. Interested parties can quickly search via the PI Product Catalog’s user interface or use the available data, for example, with AI-based tools for overviews and analyses.</p>
+<h3>Simpler Data Maintenance for Manufacturers</h3>
+<p>For device manufacturers as well, providing and updating their product information will become significantly easier. For larger product portfolios, data can be imported via BMEcat and also automatically retrieved from existing databases.</p>
+<p>Alternatively, an editor with an integrated GSD/GSDML interpreter is available. Technical parameters can be automatically imported from existing GSD or GSDML files. This reduces manual effort and makes it easier &#8211; especially for product managers &#8211; to maintain individual products.</p>
+<h3>Greater Benefits for Users and Manufacturers Worldwide</h3>
+<p>With the new PI ECLASS product catalog, PI combines the scope of its existing offering with a modern user experience, more comprehensive product information, and an internationally standardized database. Users can find and compare suitable products more effectively, while manufacturers can present their solutions with global visibility and efficiently maintain their product data.</p>
+<p>In doing so, PI is evolving the product catalog from a successful search tool into an internationally oriented product data platform for the entire PI community.</p>
+<p>The previous PI product catalog will remain available in read-only mode for research purposes. New products will be published in the new PI ECLASS product catalog going forward.</p>
+<p style="text-align: center;"><strong>Visit the new PI ECLASS Product Catalog: <a href="https://productfinder.profinet.com/" target="_blank" rel="noopener noreferrer">https://productfinder.profinet.com</a></strong></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>IO-Link Safety Devices Achieve TÜV SÜD Certification</title>
+		<link>https://profinews.com/2026/12/io-link-safety-devices-achieve-tuv-sud-certification/</link>
+		
+		<dc:creator><![CDATA[Tom Weingartner]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 19:54:01 +0000</pubDate>
+				<category><![CDATA[PI NEWS]]></category>
+		<category><![CDATA[Issue267]]></category>
+		<guid isPermaLink="false">https://profinews.com/?p=13168</guid>
+
+					<description><![CDATA[IO-Link Safety technology is based on IO-Link and brings its well-known advantages to the world of functional safety. An important milestone has now been reached: the first IO-Link Safety devices have achieved TÜV SÜD certification.]]></description>
+										<content:encoded><![CDATA[<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-13169" src="https://profinews.com/wp-content/uploads/2026/12/IO-Link-Safery-Demoboard.png" alt="" width="808" height="540" srcset="https://profinews.com/wp-content/uploads/2026/12/IO-Link-Safery-Demoboard.png 808w, https://profinews.com/wp-content/uploads/2026/12/IO-Link-Safery-Demoboard-300x200.png 300w, https://profinews.com/wp-content/uploads/2026/12/IO-Link-Safery-Demoboard-614x410.png 614w, https://profinews.com/wp-content/uploads/2026/12/IO-Link-Safery-Demoboard-640x428.png 640w, https://profinews.com/wp-content/uploads/2026/12/IO-Link-Safery-Demoboard-748x500.png 748w, https://profinews.com/wp-content/uploads/2026/12/IO-Link-Safery-Demoboard-320x214.png 320w, https://profinews.com/wp-content/uploads/2026/12/IO-Link-Safery-Demoboard-808x540.png 1056w" sizes="auto, (max-width: 808px) 100vw, 808px" /></p>
+<p>IO-Link Safety extends the established IO-Link technology to include functional safety and enables secure communication between safety-related sensors, actuators, and the higher-level safety control system. This allows safety functions &#8211; such as monitoring safety doors, controlling safe actuators, light curtains, or emergency stop devices &#8211; to be integrated flexibly and consistently into machines and systems.</p>
+<p>IO-Link Safety technology is based on IO-Link and brings its well-known advantages to the world of functional safety. The focus is on the simplified integration of safety-related devices, integration via the IODD device description file, and easy device replacement. In combination with IO-Link, IO-Link Safety opens up new possibilities for efficient, cost-effective, and future-proof machine automation.</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-medium wp-image-11845" src="https://profinews.com/wp-content/uploads/2025/08/IO-Link-Safety-Logo-300x95.jpg" alt="" width="300" height="95" srcset="https://profinews.com/wp-content/uploads/2025/08/IO-Link-Safety-Logo-300x95.jpg 300w, https://profinews.com/wp-content/uploads/2025/08/IO-Link-Safety-Logo-1024x323.jpg 1024w, https://profinews.com/wp-content/uploads/2025/08/IO-Link-Safety-Logo-1536x484.jpg 1536w, https://profinews.com/wp-content/uploads/2025/08/IO-Link-Safety-Logo-2048x646.jpg 2048w" sizes="auto, (max-width: 300px) 100vw, 300px" /></p>
+<p>The combination of the two technologies &#8211; IO-Link and IO-Link Safety &#8211; enables a holistic communication concept and supports machine and plant manufacturers in implementing functional safety as an integral part of their automation solution.</p>
+<p>With the first devices certified by TÜV SÜD, an important milestone has now been reached. This creates the essential prerequisites for practical application, IO-Link Safety can now take the next step toward market penetration.</p>
+<p>At the SPS 2026 trade show in Nuremberg, the IO-Link Community presented an exhibit in Hall 5, Booth 210, that brings together IO-Link and IO-Link Safety. The demonstration shows how different devices interact in the field of functional safety using a scaled-down robotic application with an operator and signaling unit as well as safety door monitoring. It illustrates how IO-Link Safety can be used in mechanical engineering in the future.</p>
+<p>For the first time, devices with TÜV SÜD certification are being used. These include a light curtain, a modular door interlock, an IO-Link Safety Master, and two different RFID switches.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>PI Konferenz 2027: Secure Data for Industrial AI</title>
+		<link>https://profinews.com/2026/12/pi-konferenz-2027-secure-data-for-industrial-ai/</link>
+		
+		<dc:creator><![CDATA[Michael Bowne]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 19:53:39 +0000</pubDate>
+				<category><![CDATA[Germany]]></category>
+		<category><![CDATA[REGIONAL NEWS]]></category>
+		<category><![CDATA[Issue267]]></category>
+		<guid isPermaLink="false">https://profinews.com/?p=13149</guid>
+
+					<description><![CDATA[The PNO is pleased to announce the 10th PI-Konferenz, taking place on February 24–25, 2027, in Frankfurt am Main, Germany. The guiding theme is “PI Technologies for the Factory of the Future – Secure Data for Industrial AI”.]]></description>
+										<content:encoded><![CDATA[<blockquote><p><em>Date:    February 24–25, 2027</em><br />
+<em>Venue: House of Logistics and Mobility (HOLM), Frankfurt am Main, Germany</em></p></blockquote>
+<p>The PROFIBUS Nutzerorganisation e. V. (PNO) is pleased to announce the 10th PI Conference (PI-Konferenz 2027), taking place on February 24–25, 2027, in Frankfurt am Main, Germany.</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-large wp-image-13153" src="https://profinews.com/wp-content/uploads/2026/12/PROFINEWS_PI_Conference_KeyVisual-1024x1024.jpeg" alt="" width="1024" height="1024" srcset="https://profinews.com/wp-content/uploads/2026/12/PROFINEWS_PI_Conference_KeyVisual-1024x1024.jpeg 1024w, https://profinews.com/wp-content/uploads/2026/12/PROFINEWS_PI_Conference_KeyVisual-300x300.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/PROFINEWS_PI_Conference_KeyVisual-150x150.jpeg 150w, https://profinews.com/wp-content/uploads/2026/12/PROFINEWS_PI_Conference_KeyVisual-600x600.jpeg 600w, https://profinews.com/wp-content/uploads/2026/12/PROFINEWS_PI_Conference_KeyVisual.jpeg 1200w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></p>
+<p>The anniversary conference&#8217;s guiding theme is <em>“PI Technologies for the Factory of the Future – Secure Data for Industrial AI”</em>. It will explore how standardized communication, reliable industrial data, and interoperable systems enable the next generation of industrial automation.</p>
+<p>As manufacturers face increasing pressure to improve productivity and competitiveness, Industrial AI offers new opportunities. Its successful implementation, however, depends on secure, reliable, and clearly interpretable data – an essential foundation provided by PI technologies.</p>
+<h2>Highlights of the PI Konferenz 2027:</h2>
+<ul>
+<li>Industrial AI &amp; Cybersecurity: Learn how trusted data, secure communication, and standardized information models will support future industrial applications.</li>
+<li>Keynotes from Industry Experts: Prof. Dr.-Ing. Martin Ruskowski (DFKI) will discuss Industrial AI, while IT forensics expert Martin Wundram will address current cybersecurity challenges.</li>
+<li>50 Technical Presentations: Four parallel tracks will cover practical applications, technological developments, standardization activities, and technical insights.</li>
+<li>Panel Discussions: Join the discussions, exchange ideas, and help advance key topics in industrial automation.</li>
+<li>Broad Technology Portfolio: Latest developments in PROFINET, PROFIsafe, IO-Link, IO-Link Safety, omlox, Motion Control, Robotics/SRCI, MTP, NOA, Ethernet-APL, and Single Pair Ethernet (SPE)</li>
+<li>Networking &amp; Microfair: Exchange ideas with users, manufacturers, technology providers, and automation experts.</li>
+</ul>
+<h2>From Industrial Communication to Industrial AI</h2>
+<p>The conference will demonstrate how PI technologies enable secure, seamless data exchange across industrial automation systems. Combining practical use-cases, technical insights, and standardization activities, the program highlights how interoperability, cybersecurity, and standardized communication support the integration of new applications into existing industrial environments.</p>
+<h2><strong>Celebrating 10 Editions of the PI Konferenz</strong></h2>
+<p>The 10th PI Konferenz marks an important milestone for the PI community, bringing together industry experts to exchange experiences, discuss future challenges, and strengthen collaboration.</p>
+<h2>Thanks to our Partners</h2>
+<p>We thank our partners for their valuable support and commitment to advancing open, interoperable industrial automation technologies.</p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-13154 size-large" src="https://profinews.com/wp-content/uploads/2026/12/PROFINEWS_PI_Conference_Partner-1024x512.jpeg" alt="" width="1024" height="512" srcset="https://profinews.com/wp-content/uploads/2026/12/PROFINEWS_PI_Conference_Partner-1024x512.jpeg 1024w, https://profinews.com/wp-content/uploads/2026/12/PROFINEWS_PI_Conference_Partner-300x150.jpeg 300w, https://profinews.com/wp-content/uploads/2026/12/PROFINEWS_PI_Conference_Partner.jpeg 1200w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></p>
+<h2>Register Now</h2>
+<p style="text-align: center;">Join us in Frankfurt am Main for two days of technical insights, future perspectives, and professional exchange.<br />
+For the latest program, speakers, partners, and registration, visit <a href="https://www.profibus.de/pi-konferenz" target="_blank" rel="noopener"><strong>www.pi-konferenz.de</strong></a>.<br />
+<em>Please note: The conference will be held in German.</em></p>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Industrial Digitalization Must Make Data Easier to Use</title>
+		<link>https://profinews.com/2026/11/industrial-digitalization-must-make-data-easier-to-use/</link>
+		
+		<dc:creator><![CDATA[Michael Bowne]]></dc:creator>
+		<pubDate>Wed, 04 Nov 2026 16:00:08 +0000</pubDate>
+				<category><![CDATA[PI NEWS]]></category>
+		<category><![CDATA[Issue266]]></category>
+		<guid isPermaLink="false">https://profinews.com/?p=13121</guid>
+
+					<description><![CDATA[Industrial automation continues to evolve toward more connected, data-centric, and secure production systems. What are the current developments and future directions in open standard industrial networking technologies? The goal is to enable easy integration, seamless interoperability, and secure communication for both large enterprises and small.]]></description>
+										<content:encoded><![CDATA[<h2>Connecting the Future: Integration, Interoperability, and Security in Industrial Networks</h2>
+<p>Manufacturers are surrounded by data. Sensors, drives, machines, robots, and control systems continuously generate information that could improve:</p>
+<ul>
+<li>Overall equipment effectiveness</li>
+<li>Predictive maintenance</li>
+<li>Asset management</li>
+<li>Statistical process control</li>
+<li>and many more <em>well-known</em> use-cases&#8230;</li>
+</ul>
+<p>Yet many digitalization projects struggle to deliver the expected return on investment. The problem is the amount of work required accessing and collecting that data before meaningful analysis can even begin. Furthermore, digitalization projects should be achievable to not only large enterprises, but small and medium-sized businesses as well.</p>
+<p>A disproportionate share of a digitalization project is often spent accessing, preparing, contextualizing, and sanitizing data. Teams must connect devices, interpret proprietary formats, reconcile inconsistent units, identify assets, and determine what individual data points actually mean. By the time usable information reaches an analytics platform, much of the project’s budget and momentum may already be consumed.</p>
+<p>This creates an unfavorable value equation. If most of the investment goes toward preparing data rather than extracting value from it, even a technically successful project can produce a difficult business case.</p>
+<p>At PI, we believe the answer begins by reducing complexity at its source.</p>
+<h2>Integration</h2>
+<p>The first part of this approach is improving the physical path to industrial data. Today, technologies such as IO-Link bring low-cost bi-directional digital communication directly to sensors and actuators, making process values, parameters, and diagnostics more readily accessible. Single-Pair Ethernet, or SPE, extends Ethernet connectivity with simpler cabling and power options for a broad range of industrial applications. Ethernet-APL applies similar principles to process automation, including long cable runs, two-wire power and communication, and intrinsic safety for hazardous environments. Together, these technologies help remove the physical barriers that have historically kept valuable data trapped at the field level.</p>
+<p>Connectivity alone, however, is not enough. Data must also carry consistent meaning.</p>
+<h2>Interoperability</h2>
+<p>That is why the second part of the strategy focuses on standardized information models, application profiles, and companion specifications. These models define common structures, units, scaling, diagnostics, and asset information so that data can be interpreted consistently across vendors and systems. Whether information is accessed through a PLC, an edge gateway, or directly from a device, it should look and behave the same to the application consuming it. In simple terms, communication technologies provide the “how,” while companion specifications provide the “what.”</p>
+<h2>Security</h2>
+<p>Security must remain integral to both layers. As industrial networks converge and field data becomes more accessible, protection cannot be added as an afterthought. PI’s scalable security approach addresses secure cells, controlled access, protected real-time communication, authentication, integrity, role-based access, and optional confidentiality according to operational requirements.</p>
+<p>The goal is not simply to collect more data. It is to make trusted, contextualized, and secure data easier to reach and immediately useful. When less effort is spent preparing information, more effort can be directed toward analysis, optimization, and measurable operational improvement. That is how digitalization moves from an integration exercise to a repeatable source of business value.</p>
+<h4 style="text-align: right;"><img loading="lazy" decoding="async" class="alignright size-medium wp-image-6563" src="https://profinews.com/wp-content/uploads/2018/06/Bowne_headshot-copy-3-300x169.jpg" alt="" width="300" height="169" srcset="https://profinews.com/wp-content/uploads/2018/06/Bowne_headshot-copy-3-300x169.jpg 300w, https://profinews.com/wp-content/uploads/2018/06/Bowne_headshot-copy-3-960x540.jpg 1056w, https://profinews.com/wp-content/uploads/2018/06/Bowne_headshot-copy-3-568x320.jpg 568w, https://profinews.com/wp-content/uploads/2018/06/Bowne_headshot-copy-3-748x420.jpg 748w, https://profinews.com/wp-content/uploads/2018/06/Bowne_headshot-copy-3-640x360.jpg 640w, https://profinews.com/wp-content/uploads/2018/06/Bowne_headshot-copy-3-614x345.jpg 614w, https://profinews.com/wp-content/uploads/2018/06/Bowne_headshot-copy-3-320x180.jpg 320w, https://profinews.com/wp-content/uploads/2018/06/Bowne_headshot-copy-3.jpg 960w" sizes="auto, (max-width: 300px) 100vw, 300px" />Michael Bowne<br />
+Deputy Chairman, PI</h4>]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>PI Demonstrates Security Solutions for Industrial Automation at SPS 2026</title>
+		<link>https://profinews.com/2026/11/pi-demonstrates-security-solutions-for-industrial-automation-at-sps-2026/</link>
+		
+		<dc:creator><![CDATA[Michael Bowne]]></dc:creator>
+		<pubDate>Wed, 04 Nov 2026 15:59:46 +0000</pubDate>
+				<category><![CDATA[PI NEWS]]></category>
+		<category><![CDATA[Issue266]]></category>
+		<guid isPermaLink="false">https://profinews.com/?p=13082</guid>
+
+					<description><![CDATA[How can industrial communication systems be designed securely, and what solutions does PI offer? At SPS 2026, Nov 24-26 in Nuremberg, Germany, PI will present the latest developments for industrial automation in Hall 5, Booth 210.]]></description>
+										<content:encoded><![CDATA[<p><img loading="lazy" decoding="async" class="aligncenter wp-image-13083 size-full" src="https://profinews.com/wp-content/uploads/2026/11/Grafik_SPS-feat.jpg" alt="" width="960" height="540" srcset="https://profinews.com/wp-content/uploads/2026/11/Grafik_SPS-feat.jpg 960w, https://profinews.com/wp-content/uploads/2026/11/Grafik_SPS-feat-300x169.jpg 300w, https://profinews.com/wp-content/uploads/2026/11/Grafik_SPS-feat-800x450.jpg 800w, https://profinews.com/wp-content/uploads/2026/11/Grafik_SPS-feat-614x345.jpg 614w, https://profinews.com/wp-content/uploads/2026/11/Grafik_SPS-feat-640x360.jpg 640w, https://profinews.com/wp-content/uploads/2026/11/Grafik_SPS-feat-320x180.jpg 320w, https://profinews.com/wp-content/uploads/2026/11/Grafik_SPS-feat-748x420.jpg 748w, https://profinews.com/wp-content/uploads/2026/11/Grafik_SPS-feat-960x540.jpg 1056w" sizes="auto, (max-width: 960px) 100vw, 960px" /><br />
+How can industrial communication systems be designed securely, and what solutions does PI offer? At SPS 2026, taking place November 24–26 in Nuremberg, PI – together with its more than 80 co-exhibitors – will present the latest developments and solutions for industrial automation in Hall 5, Booth 210. The focus will be on industrial security, future-proof communication technologies, and hands-on demonstrations.</p>
+<p>A highlight of the program is the Security Coffee Session with Prof. Dr. Karl-Heinz Niemann, a long-standing expert in industrial cybersecurity, on Tuesday, November 24, at 1:00 p.m. It offers an opportunity to learn about key issues in industrial security and PI’s approach in this regard. In addition, throughout the trade show’s opening hours, visitors can discuss their own questions and challenges directly with PI security experts through hands-on demonstrations &#8211; ranging from integration to application. Another new feature is a multi-vendor security demo illustrating the benefits of scalable security and PROFINET V2.5.</p>
+<h2>Experience Technologies Live: PI Tours and Technical Presentations</h2>
+<p>Those seeking a concise overview of PI’s technology portfolio can participate in the free PI tours. These take place daily at 2:00 p.m. during the trade show. In addition, PI offers short presentations on current trending topics. These tours and presentations provide insight into the technologies on display, live demonstrations, and their potential applications in industrial automation.</p>
+<h2>Broad Technology Portfolio and Hands-On Demonstrations</h2>
+<p>The PI joint booth will showcase the company’s broad technology portfolio, the diversity of industrial communication, and the latest developments in automation. The focus includes, among other things, Single Pair Ethernet (SPE), Ethernet-APL, industrial security, vertical integration, PROFINET, PROFIBUS, IO-Link, PROFIsafe, PROFIdrive, omlox, MTP, SRCI, and NOA, as well as industrial AI. Live demonstrations show how these technologies work together and open up new possibilities for end-to-end communication and intelligent automation. The wide variety of devices and presentations by co-exhibitors will illustrate the concrete implementation and practical application of PI technologies.</p>
+<p>The PI joint booth thus offers a comprehensive insight into current developments in industrial communication and the possibilities of modern automation. PI experts will be available to answer technical questions and engage in discussions.</p>]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

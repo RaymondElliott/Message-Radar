@@ -84,17 +84,25 @@ pub fn score_item(
 }
 
 ///|
-/// Score, sort desc by total, keep Top N above threshold.
+/// Score, drop expired (known age > max_age_days), sort by total
+/// desc then newest first, keep Top N above threshold.
+/// Unknown publish date: kept, timeliness scored as 30 days old.
 /// Empty result = silence: nothing worth pushing.
 pub fn top_n(
   items : Array[Item],
   keywords : Array[(String, Int32)],
   n : Int32,
   threshold : Int32,
+  now_sec : Int64,
+  max_age_days : Int32,
 ) -> Array[Scored] {
   let scored : Array[Scored] = []
   for item in items {
-    let score = score_item(item, keywords, 0)
+    let age = age_days(now_sec, item.published)
+    if age > max_age_days {
+      continue
+    }
+    let score = score_item(item, keywords, if age < 0 { 30 } else { age })
     if score.total() >= threshold {
       scored.push({ item, score, })
     }
@@ -102,7 +110,10 @@ pub fn top_n(
   // insertion sort desc (small N by design)
   for i in 1..<scored.length() {
     let mut j = i
-    while j > 0 && scored[j].score.total() > scored[j - 1].score.total() {
+    while j > 0 &&
+      (scored[j].score.total() > scored[j - 1].score.total() ||
+        (scored[j].score.total() == scored[j - 1].score.total() &&
+          scored[j].item.published > scored[j - 1].item.published)) {
       let tmp = scored[j]
       scored[j] = scored[j - 1]
       scored[j - 1] = tmp
@@ -124,6 +135,7 @@ test "score relevant title high" {
     summary: "release guide",
     source: "PI",
     weight: 3,
+  published: 0,
   }
   let s = score_item(item, default_keywords(), 0)
   assert_true(s.relevance >= 20)
@@ -140,9 +152,10 @@ test "score irrelevant low and silence" {
       summary: "fun",
       source: "tabloid",
       weight: 1,
+    published: 0,
     },
   ]
-  let top = top_n(items, default_keywords(), 5, 40)
+  let top = top_n(items, default_keywords(), 5, 40, 0, 120)
   assert_eq(top.length(), 0)
 }
 
@@ -155,6 +168,7 @@ test "top_n sorts and caps" {
       summary: "",
       source: "s",
       weight: 1,
+    published: 0,
     },
     {
       title: "EtherCAT release",
@@ -162,6 +176,7 @@ test "top_n sorts and caps" {
       summary: "guide",
       source: "s",
       weight: 3,
+    published: 0,
     },
     {
       title: "agent hackathon open",
@@ -169,9 +184,26 @@ test "top_n sorts and caps" {
       summary: "",
       source: "s",
       weight: 2,
+    published: 0,
     },
   ]
-  let top = top_n(items, default_keywords(), 2, 20)
+  let top = top_n(items, default_keywords(), 2, 20, 0, 120)
   assert_eq(top.length(), 2)
   assert_true(top[0].score.total() >= top[1].score.total())
+}
+
+///|
+test "top_n drops expired keeps unknown date" {
+  let now = parse_iso8601("2026-12-25T12:00:00Z")
+  let mk = fn(title : String, published : Int64) -> Item {
+    { title, link: "https://x.com/" + title, summary: "release guide", source: "s", weight: 3, published, }
+  }
+  let items = [
+    mk("EtherCAT old", parse_iso8601("2026-01-01T00:00:00Z")),
+    mk("EtherCAT fresh", parse_iso8601("2026-12-25T00:00:00Z")),
+    mk("EtherCAT nodate", 0),
+  ]
+  let top = top_n(items, default_keywords(), 5, 20, now, 120)
+  assert_eq(top.length(), 2)
+  assert_eq(top[0].item.title, "EtherCAT fresh")
 }

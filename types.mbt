@@ -6,6 +6,7 @@ pub(all) struct Item {
   summary : String
   source : String
   weight : Int32
+  published : Int64 // epoch seconds, 0 = unknown
 }
 
 ///|

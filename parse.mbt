@@ -19,6 +19,37 @@ fn decode_entities(s : String) -> String {
   .replace_all(old="&apos;", new="'")
 }
 
+
+///|
+/// Strip HTML tags from a summary, collapse whitespace runs.
+pub fn strip_html(s : String) -> String {
+  let mut out = ""
+  let mut in_tag = false
+  let mut last_space = true
+  for c in s {
+    if c == '<' {
+      in_tag = true
+    } else if c == '>' {
+      in_tag = false
+      if !last_space {
+        out += " "
+        last_space = true
+      }
+    } else if !in_tag {
+      if c == ' ' || c == '\n' || c == '\t' || c == '\r' {
+        if !last_space {
+          out += " "
+          last_space = true
+        }
+      } else {
+        out += "\{c}"
+        last_space = false
+      }
+    }
+  }
+  out.trim().to_owned()
+}
+
 ///|
 /// Extract inner text of first <tag>...</tag> in block, "" if absent.
 fn tag_text(block : String, tag : String) -> String {
@@ -45,6 +76,12 @@ fn atom_link(block : String) -> String {
       }
     None => ""
   }
+}
+
+
+///|
+fn first_nonempty(a : String, b : String) -> String {
+  if a != "" { a } else { b }
 }
 
 ///|
@@ -86,7 +123,8 @@ pub fn parse_feed(xml : String, source : Source) -> Array[Item] {
         items.push({
           title,
           link,
-          summary: tag_text(b, "description"),
+          summary: strip_html(tag_text(b, "description")),
+          published: parse_feed_date(tag_text(b, "pubDate")),
           source: source.name,
           weight: source.weight,
         })
@@ -101,7 +139,8 @@ pub fn parse_feed(xml : String, source : Source) -> Array[Item] {
       items.push({
         title,
         link,
-        summary: tag_text(b, "summary"),
+        summary: strip_html(tag_text(b, "summary")),
+        published: parse_feed_date(first_nonempty(tag_text(b, "updated"), tag_text(b, "published"))),
         source: source.name,
         weight: source.weight,
       })
@@ -112,20 +151,23 @@ pub fn parse_feed(xml : String, source : Source) -> Array[Item] {
 
 ///|
 test "parse rss items" {
-  let xml = "<rss><channel><item><title>Hello &amp; World</title><link>https://x.com/1</link><description>d1</description></item><item><title><![CDATA[Second]]></title><link>https://x.com/2</link></item></channel></rss>"
+  let xml = "<rss><channel><item><title>Hello &amp; World</title><link>https://x.com/1</link><description>&lt;p&gt;d1 &lt;b&gt;bold&lt;/b&gt;&lt;/p&gt;</description><pubDate>Wed, 23 Dec 2026 19:17:45 +0000</pubDate></item><item><title><![CDATA[Second]]></title><link>https://x.com/2</link></item></channel></rss>"
   let items = parse_feed(xml, { name: "s", url: "u", weight: 2, })
   assert_eq(items.length(), 2)
   assert_eq(items[0].title, "Hello & World")
   assert_eq(items[1].title, "Second")
   assert_eq(items[0].weight, 2)
+  assert_eq(items[0].summary, "d1 bold")
+  assert_eq(format_date(items[0].published), "2026-12-23")
 }
 
 ///|
 test "parse atom entries" {
-  let xml = "<feed><entry><title>Rel</title><link href=\"https://x.com/r1\"/><summary>notes</summary></entry></feed>"
+  let xml = "<feed><entry><title>Rel</title><link href=\"https://x.com/r1\"/><summary>notes</summary><updated>2026-10-15T11:50:21Z</updated></entry></feed>"
   let items = parse_feed(xml, { name: "gh", url: "u", weight: 3, })
   assert_eq(items.length(), 1)
   assert_eq(items[0].link, "https://x.com/r1")
+  assert_eq(format_date(items[0].published), "2026-10-15")
 }
 
 ///|

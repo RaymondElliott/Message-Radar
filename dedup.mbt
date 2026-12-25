@@ -84,6 +84,7 @@ test "dedup drops same normalized link" {
       summary: "",
       source: "s",
       weight: 1,
+    published: 0,
     },
     {
       title: "a2",
@@ -91,6 +92,7 @@ test "dedup drops same normalized link" {
       summary: "",
       source: "s",
       weight: 1,
+    published: 0,
     },
     {
       title: "b",
@@ -98,6 +100,7 @@ test "dedup drops same normalized link" {
       summary: "",
       source: "s",
       weight: 1,
+    published: 0,
     },
   ]
   let (kept, dropped) = dedup(items)
